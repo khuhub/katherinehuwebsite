@@ -11,7 +11,7 @@ import freeze from './freeze';
 const EXPS = [
   { key: 'meta', name: 'Meta', role: 'software engineer intern · ai infra', logo: '/lg-meta.webp', photo: '/exp-meta.webp', link: 'https://www.meta.com', song: '/songs/meta.mp3' },
   { key: 'elevenlabs', name: 'ElevenLabs', role: 'campus ambassador', logo: '/eleven-logo.webp', photo: '/exp-eleven.webp', link: 'https://elevenlabs.io/', song: '/songs/elevenlabs.mp3' },
-  { key: 'myovara', name: 'Myovara', role: 'lead mobile engineer & team lead', logo: '/lg-myovara.webp', photo: '/exp-myovara.webp', link: 'https://tech.cornell.edu/built/myovara-labs/', song: '/songs/myovara.mp3' },
+  { key: 'myovara', name: 'Myovara', role: 'software engineer', logo: '/lg-myovara.webp', photo: '/exp-myovara.webp', link: 'https://tech.cornell.edu/built/myovara-labs/', song: '/songs/myovara.mp3' },
   { key: 'hack4impact', name: 'Hack4Impact Cornell', role: 'technical lead & software developer', logo: '/lg-hack.webp', photo: '/exp-hack.webp', link: 'https://www.cornellh4i.org/', song: '/songs/hack4impact.mp3' },
   { key: 'wicc', name: 'Women in Computing at Cornell', role: 'technical committee member', logo: '/lg-wicc.webp', photo: '/exp-wicc.webp', link: 'https://wicc.cornell.edu/#/', song: '/songs/wicc.mp3' },
   { key: 'cs2112', name: 'Cornell CS 2112', role: 'teaching assistant', logo: '/lg-cornell.webp', photo: '/exp-cornell.webp', link: 'https://www.cs.cornell.edu/', song: '/songs/cs2112.mp3' },
