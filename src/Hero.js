@@ -59,7 +59,7 @@ export default function Hero() {
         <div className="hero-social">
           <a href="https://github.com/khuhub" target="_blank" rel="noreferrer" aria-label="GitHub"><img src="/git-ink.webp" alt="" /></a>
           <a href="https://www.linkedin.com/in/katherine-hu317" target="_blank" rel="noreferrer" aria-label="LinkedIn"><img src="/linkedin-ink.webp" alt="" /></a>
-          <a href="https://x.com/hu_intheworld" target="_blank" rel="noreferrer" aria-label="X"><img src="/x-ink.webp" alt="" /></a>
+          <a href="https://x.com/hu_intheworld" target="_blank" rel="noreferrer" aria-label="X"><img src="/x-mark.webp" alt="" /></a>
           <a href="mailto:katherine.y.hu@gmail.com" aria-label="Email"><img src="/email-ink.webp" alt="" /></a>
         </div>
         <Frame />
