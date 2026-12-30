@@ -1,0 +1,24 @@
+src/HeroIntro.js
+  s_8e076e4a9a5a45::t_b539d9333db518 15-18,21-22,58-59,61,64-65,67-69,71-72,76,80-82,84-87,90-93,97
+  s_8e076e4a9a5a45::t_78508fafd943b0 77
+  s_8e076e4a9a5a45::t_6e676bf377af06 19-20,66,70,73-75,78-79,83,96
+public/engine/face.js
+  s_8e076e4a9a5a45::t_08bc80fc67992a 291-295,297,326-337,345,347,352
+  s_8e076e4a9a5a45::t_6e676bf377af06 303,305,341
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "94f254810bca0a9a1e23c0aa4f98af08953ff793",
+  "prompts": {},
+  "sessions": {
+    "s_8e076e4a9a5a45": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7f3c4525-5cb3-4d13-bdad-4527538ade80",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Katherine Hu <katherine.y.hu@gmail.com>"
+    }
+  }
+}
